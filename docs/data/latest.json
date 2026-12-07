@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-06T22:35:30.936446+00:00",
+  "updated_at": "2026-12-07T05:51:36.429964+00:00",
   "analyses": [
     {
       "inst_id": "BTC-USDT",
       "bar": "4H",
-      "timestamp": "2026-12-06T20:00:00+00:00",
-      "price": 45723.3,
-      "change_pct": -2.09,
+      "timestamp": "2026-12-07T04:00:00+00:00",
+      "price": 47635.2,
+      "change_pct": 0.91,
       "candle": {
-        "ts": "2026-12-06T20:00:00+00:00",
-        "open": 46697.3,
-        "high": 46988.8,
-        "low": 45723.3,
-        "close": 45723.3,
-        "vol": 1090.29788161
+        "ts": "2026-12-07T04:00:00+00:00",
+        "open": 47205.0,
+        "high": 47993.0,
+        "low": 47130.1,
+        "close": 47635.2,
+        "vol": 1705.58340528
       },
-      "ema20": 47464.3,
-      "ema50": 52188.0,
+      "ema20": 47512.6,
+      "ema50": 51789.1,
       "ema200": null,
       "ema_cross": "bear_align",
-      "rsi": 38.2,
-      "rsi_label": "偏弱",
+      "rsi": 45.5,
+      "rsi_label": "中性",
       "rsi_divergence": null,
-      "atr": 2104.5,
-      "atr_pct": 4.6,
+      "atr": 1999.8,
+      "atr_pct": 4.2,
       "channel": "descending",
-      "slope_high": -529.7,
-      "slope_low": -431.9,
+      "slope_high": -328.9,
+      "slope_low": -236.2,
       "swing_highs": [
         [
           61500.0,
@@ -75,20 +75,26 @@
           "count": 6
         },
         {
-          "price": 59178.9,
-          "count": 8
+          "price": 58949.8,
+          "count": 6
         },
         {
-          "price": 59359.5,
-          "count": 16
+          "price": 59203.7,
+          "count": 6
         }
       ],
       "breakouts": [
         {
-          "type": "fake_low",
-          "time": "2026-12-05T12:00:00+00:00",
-          "level": 41540.7,
-          "close": 42268.3
+          "type": "fake_high",
+          "time": "2026-12-07T00:00:00+00:00",
+          "level": 47312.4,
+          "close": 47200.0
+        },
+        {
+          "type": "break_high",
+          "time": "2026-12-07T04:00:00+00:00",
+          "level": 47312.4,
+          "close": 47635.2
         }
       ],
       "liquidity_highs": [
@@ -100,23 +106,17 @@
       ],
       "patterns": [
         {
-          "type": "bullish_engulf",
-          "time": "2026-12-06T08:00:00+00:00",
-          "close": 44983.7
+          "type": "pin_bar_bull",
+          "time": "2026-12-06T20:00:00+00:00",
+          "close": 46428.5
         },
         {
-          "type": "bearish_engulf",
-          "time": "2026-12-06T20:00:00+00:00",
-          "close": 45723.3
+          "type": "bullish_engulf",
+          "time": "2026-12-07T00:00:00+00:00",
+          "close": 47200.0
         }
       ],
       "fvgs": [
-        {
-          "type": "bear_fvg",
-          "time": "2026-12-05T12:00:00+00:00",
-          "low": 43919.3,
-          "high": 44000.6
-        },
         {
           "type": "bull_fvg",
           "time": "2026-12-06T12:00:00+00:00",
@@ -128,11 +128,17 @@
           "time": "2026-12-06T16:00:00+00:00",
           "low": 45399.9,
           "high": 45944.4
+        },
+        {
+          "type": "bull_fvg",
+          "time": "2026-12-07T04:00:00+00:00",
+          "low": 46988.8,
+          "high": 47130.1
         }
       ],
-      "vol_ratio": 17.0,
-      "bull_signals": 0,
-      "bear_signals": 5,
+      "vol_ratio": 29.0,
+      "bull_signals": 1,
+      "bear_signals": 4,
       "verdict": "偏空",
       "bias": null,
       "strategy_long": {
@@ -140,76 +146,76 @@
         "label": "做多",
         "entry_zone": [
           44918.2,
-          45549.5
+          45518.1
         ],
-        "stop_loss": 41761.4,
+        "stop_loss": 41918.5,
         "take_profit": [
           51155.0,
-          59178.9
+          58949.8
         ],
-        "risk_reward": 1.98,
+        "risk_reward": 2.08,
         "reasons_for": [
+          "看涨K线形态",
           "看涨K线形态"
         ],
         "reasons_against": [
           "下降通道，趋势向下",
           "均线空头排列",
-          "RSI 38 偏弱",
-          "看跌K线形态"
+          "RSI 46 偏弱"
         ],
-        "confidence": -3
+        "confidence": -1
       },
       "strategy_short": {
         "direction": "short",
         "label": "做空",
         "entry_zone": [
-          50523.7,
+          50555.1,
           51155.0
         ],
-        "stop_loss": 54311.8,
+        "stop_loss": 54154.7,
         "take_profit": [
           44918.2,
-          44841.5
+          45155.6
         ],
-        "risk_reward": 1.98,
+        "risk_reward": 2.08,
         "reasons_for": [
           "下降通道，趋势向下",
-          "均线空头排列",
-          "看跌K线形态"
+          "均线空头排列"
         ],
         "reasons_against": [
+          "看涨K线形态",
           "看涨K线形态"
         ],
-        "confidence": 2
+        "confidence": 0
       },
       "primary_strategy": "short"
     },
     {
       "inst_id": "ETH-USDT",
       "bar": "4H",
-      "timestamp": "2026-12-06T20:00:00+00:00",
-      "price": 1428.25,
-      "change_pct": -1.55,
+      "timestamp": "2026-12-07T04:00:00+00:00",
+      "price": 1482.39,
+      "change_pct": 0.93,
       "candle": {
-        "ts": "2026-12-06T20:00:00+00:00",
-        "open": 1450.69,
-        "high": 1461.79,
-        "low": 1427.1,
-        "close": 1428.25,
-        "vol": 32354.918837
+        "ts": "2026-12-07T04:00:00+00:00",
+        "open": 1468.69,
+        "high": 1495.37,
+        "low": 1466.56,
+        "close": 1482.39,
+        "vol": 20262.958421
       },
-      "ema20": 1453.1,
-      "ema50": 1539.7,
+      "ema20": 1457.5,
+      "ema50": 1532.4,
       "ema200": null,
       "ema_cross": "bear_align",
-      "rsi": 43.5,
+      "rsi": 50.5,
       "rsi_label": "中性",
       "rsi_divergence": null,
-      "atr": 58.2,
-      "atr_pct": 4.07,
+      "atr": 56.7,
+      "atr_pct": 3.83,
       "channel": "ranging",
-      "slope_high": -13.2,
-      "slope_low": -11.5,
+      "slope_high": -8.2,
+      "slope_low": -6.4,
       "swing_highs": [
         [
           1726.28,
@@ -276,6 +282,12 @@
           "time": "2026-12-05T20:00:00+00:00",
           "level": 1322.96,
           "close": 1329.84
+        },
+        {
+          "type": "fake_low",
+          "time": "2026-12-07T04:00:00+00:00",
+          "level": 1479.07,
+          "close": 1482.39
         }
       ],
       "liquidity_highs": [],
@@ -288,16 +300,15 @@
         {
           "type": "bearish_engulf",
           "time": "2026-12-06T20:00:00+00:00",
-          "close": 1428.25
+          "close": 1432.05
+        },
+        {
+          "type": "bullish_engulf",
+          "time": "2026-12-07T00:00:00+00:00",
+          "close": 1468.64
         }
       ],
       "fvgs": [
-        {
-          "type": "bear_fvg",
-          "time": "2026-12-05T12:00:00+00:00",
-          "low": 1379.26,
-          "high": 1387.27
-        },
         {
           "type": "bull_fvg",
           "time": "2026-12-06T04:00:00+00:00",
@@ -309,87 +320,93 @@
           "time": "2026-12-06T16:00:00+00:00",
           "low": 1422.69,
           "high": 1435.0
+        },
+        {
+          "type": "bull_fvg",
+          "time": "2026-12-07T04:00:00+00:00",
+          "low": 1461.79,
+          "high": 1466.56
         }
       ],
-      "vol_ratio": 49.0,
-      "bull_signals": 0,
-      "bear_signals": 4,
-      "verdict": "偏空",
+      "vol_ratio": 31.0,
+      "bull_signals": 2,
+      "bear_signals": 2,
+      "verdict": "多空交织",
       "bias": null,
       "strategy_long": {
         "direction": "long",
         "label": "做多",
         "entry_zone": [
           1404.0,
-          1421.5
+          1421.0
         ],
-        "stop_loss": 1316.7,
+        "stop_loss": 1319.0,
         "take_profit": [
           1548.7,
           1567.4
         ],
-        "risk_reward": 1.66,
-        "reasons_for": [],
+        "risk_reward": 1.7,
+        "reasons_for": [
+          "看涨K线形态"
+        ],
         "reasons_against": [
           "均线空头排列",
-          "RSI 44 偏弱",
           "看跌K线形态"
         ],
-        "confidence": -3
+        "confidence": -1
       },
       "strategy_short": {
         "direction": "short",
         "label": "做空",
         "entry_zone": [
-          1531.2,
+          1531.7,
           1548.7
         ],
-        "stop_loss": 1636.0,
+        "stop_loss": 1633.8,
         "take_profit": [
           1404.0,
           1390.0
         ],
-        "risk_reward": 1.66,
+        "risk_reward": 1.7,
         "reasons_for": [
           "均线空头排列",
           "看跌K线形态"
         ],
-        "reasons_against": [],
-        "confidence": 2
+        "reasons_against": [
+          "RSI 50 偏强",
+          "看涨K线形态"
+        ],
+        "confidence": 0
       },
-      "primary_strategy": "short"
+      "primary_strategy": "long"
     },
     {
       "inst_id": "SOL-USDT",
       "bar": "4H",
-      "timestamp": "2026-12-06T20:00:00+00:00",
-      "price": 61.13,
-      "change_pct": -1.36,
+      "timestamp": "2026-12-07T04:00:00+00:00",
+      "price": 61.36,
+      "change_pct": -0.15,
       "candle": {
-        "ts": "2026-12-06T20:00:00+00:00",
-        "open": 61.97,
-        "high": 62.53,
-        "low": 61.1,
-        "close": 61.13,
-        "vol": 61996.249975
+        "ts": "2026-12-07T04:00:00+00:00",
+        "open": 61.45,
+        "high": 62.24,
+        "low": 61.25,
+        "close": 61.36,
+        "vol": 79783.329147
       },
-      "ema20": 61.6,
-      "ema50": 65.3,
+      "ema20": 61.5,
+      "ema50": 65.0,
       "ema200": null,
       "ema_cross": "bear_align",
-      "rsi": 45.5,
+      "rsi": 46.2,
       "rsi_label": "中性",
-      "rsi_divergence": "bullish",
-      "atr": 2.5,
-      "atr_pct": 4.13,
+      "rsi_divergence": null,
+      "atr": 2.4,
+      "atr_pct": 3.96,
       "channel": "ranging",
-      "slope_high": -0.5,
-      "slope_low": -0.4,
+      "slope_high": -0.3,
+      "slope_low": -0.2,
       "swing_highs": [
-        [
-          74.09,
-          "2026-12-01T00:00:00+00:00"
-        ],
         [
           74.25,
           "2026-12-01T12:00:00+00:00"
@@ -401,6 +418,10 @@
         [
           70.92,
           "2026-12-03T20:00:00+00:00"
+        ],
+        [
+          63.0,
+          "2026-12-06T16:00:00+00:00"
         ]
       ],
       "swing_lows": [
@@ -433,12 +454,12 @@
           "count": 6
         },
         {
-          "price": 70.2,
-          "count": 9
+          "price": 70.3,
+          "count": 11
         },
         {
           "price": 70.5,
-          "count": 13
+          "count": 6
         }
       ],
       "breakouts": [],
@@ -448,11 +469,6 @@
       ],
       "patterns": [
         {
-          "type": "pin_bar_bull",
-          "time": "2026-12-06T04:00:00+00:00",
-          "close": 59.3
-        },
-        {
           "type": "pin_bar_bear",
           "time": "2026-12-06T16:00:00+00:00",
           "close": 61.98
@@ -460,7 +476,12 @@
         {
           "type": "bearish_engulf",
           "time": "2026-12-06T20:00:00+00:00",
-          "close": 61.13
+          "close": 61.19
+        },
+        {
+          "type": "pin_bar_bear",
+          "time": "2026-12-07T04:00:00+00:00",
+          "close": 61.36
         }
       ],
       "fvgs": [
@@ -483,7 +504,7 @@
           "high": 61.43
         }
       ],
-      "vol_ratio": 14.0,
+      "vol_ratio": 19.0,
       "bull_signals": 0,
       "bear_signals": 4,
       "verdict": "偏空",
@@ -495,23 +516,21 @@
           56.3,
           57.0
         ],
-        "stop_loss": 52.5,
+        "stop_loss": 52.7,
         "take_profit": [
           62.1,
-          70.2
+          70.3
         ],
-        "risk_reward": 1.53,
-        "reasons_for": [
-          "RSI 底背离",
-          "看涨K线形态"
-        ],
+        "risk_reward": 1.61,
+        "reasons_for": [],
         "reasons_against": [
           "均线空头排列",
           "RSI 46 偏弱",
           "看跌K线形态",
+          "看跌K线形态",
           "看跌K线形态"
         ],
-        "confidence": -2
+        "confidence": -5
       },
       "strategy_short": {
         "direction": "short",
@@ -520,51 +539,49 @@
           61.4,
           62.1
         ],
-        "stop_loss": 65.8,
+        "stop_loss": 65.7,
         "take_profit": [
           56.3,
-          54.6
+          54.9
         ],
-        "risk_reward": 1.57,
+        "risk_reward": 1.61,
         "reasons_for": [
           "均线空头排列",
           "看跌K线形态",
+          "看跌K线形态",
           "看跌K线形态"
         ],
-        "reasons_against": [
-          "RSI 底背离",
-          "看涨K线形态"
-        ],
-        "confidence": 1
+        "reasons_against": [],
+        "confidence": 4
       },
       "primary_strategy": "short"
     },
     {
       "inst_id": "HYPE-USDT",
       "bar": "4H",
-      "timestamp": "2026-12-06T20:00:00+00:00",
-      "price": 62.471,
-      "change_pct": -0.4,
+      "timestamp": "2026-12-07T04:00:00+00:00",
+      "price": 62.406,
+      "change_pct": 1.12,
       "candle": {
-        "ts": "2026-12-06T20:00:00+00:00",
-        "open": 62.722,
-        "high": 63.357,
-        "low": 62.098,
-        "close": 62.471,
-        "vol": 37095.203
+        "ts": "2026-12-07T04:00:00+00:00",
+        "open": 61.713,
+        "high": 63.417,
+        "low": 61.411,
+        "close": 62.406,
+        "vol": 50004.4563
       },
-      "ema20": 61.7,
-      "ema50": 62.8,
+      "ema20": 61.8,
+      "ema50": 62.7,
       "ema200": null,
       "ema_cross": "bear_align",
-      "rsi": 51.2,
+      "rsi": 51.1,
       "rsi_label": "中性",
       "rsi_divergence": null,
-      "atr": 2.9,
-      "atr_pct": 4.71,
+      "atr": 2.8,
+      "atr_pct": 4.56,
       "channel": "ranging",
-      "slope_high": -0.2,
-      "slope_low": -0.1,
+      "slope_high": -0.1,
+      "slope_low": 0.0,
       "swing_highs": [
         [
           67.8,
@@ -603,26 +620,26 @@
       ],
       "supports": [
         {
-          "price": 62.3,
-          "count": 8
+          "price": 62.2,
+          "count": 6
         },
         {
-          "price": 61.7,
-          "count": 9
+          "price": 61.8,
+          "count": 10
         },
         {
-          "price": 60.6,
-          "count": 7
+          "price": 61.5,
+          "count": 6
         }
       ],
       "resistances": [
         {
           "price": 62.8,
-          "count": 18
+          "count": 15
         },
         {
           "price": 63.4,
-          "count": 8
+          "count": 9
         },
         {
           "price": 64.2,
@@ -630,12 +647,6 @@
         }
       ],
       "breakouts": [
-        {
-          "type": "fake_low",
-          "time": "2026-12-05T08:00:00+00:00",
-          "level": 57.065,
-          "close": 57.535
-        },
         {
           "type": "fake_low",
           "time": "2026-12-05T16:00:00+00:00",
@@ -676,34 +687,42 @@
           "type": "fake_high",
           "time": "2026-12-06T20:00:00+00:00",
           "level": 63.025,
-          "close": 62.471
+          "close": 62.469
         },
         {
-          "type": "break_low",
-          "time": "2026-12-06T04:00:00+00:00",
+          "type": "fake_low",
+          "time": "2026-12-06T20:00:00+00:00",
+          "level": 61.958,
+          "close": 62.469
+        },
+        {
+          "type": "fake_high",
+          "time": "2026-12-07T00:00:00+00:00",
+          "level": 63.025,
+          "close": 61.707
+        },
+        {
+          "type": "fake_low",
+          "time": "2026-12-07T00:00:00+00:00",
           "level": 60.947,
-          "close": 60.542
+          "close": 61.707
         },
         {
-          "type": "break_low",
-          "time": "2026-12-06T04:00:00+00:00",
-          "level": 60.714,
-          "close": 60.542
+          "type": "fake_high",
+          "time": "2026-12-07T04:00:00+00:00",
+          "level": 63.368,
+          "close": 62.406
+        },
+        {
+          "type": "fake_low",
+          "time": "2026-12-07T04:00:00+00:00",
+          "level": 61.958,
+          "close": 62.406
         }
       ],
       "liquidity_highs": [],
       "liquidity_lows": [],
       "patterns": [
-        {
-          "type": "pin_bar_bull",
-          "time": "2026-12-06T04:00:00+00:00",
-          "close": 60.542
-        },
-        {
-          "type": "bullish_engulf",
-          "time": "2026-12-06T08:00:00+00:00",
-          "close": 61.807
-        },
         {
           "type": "pin_bar_bear",
           "time": "2026-12-06T12:00:00+00:00",
@@ -715,15 +734,8 @@
           "close": 62.721
         }
       ],
-      "fvgs": [
-        {
-          "type": "bear_fvg",
-          "time": "2026-12-05T12:00:00+00:00",
-          "low": 58.667,
-          "high": 58.811
-        }
-      ],
-      "vol_ratio": 24.0,
+      "fvgs": [],
+      "vol_ratio": 36.0,
       "bull_signals": 2,
       "bear_signals": 2,
       "verdict": "多空交织",
@@ -732,76 +744,72 @@
         "direction": "long",
         "label": "做多",
         "entry_zone": [
-          62.3,
-          63.2
+          62.2,
+          63.0
         ],
-        "stop_loss": 57.9,
+        "stop_loss": 58.0,
         "take_profit": [
           62.8,
           63.4
         ],
-        "risk_reward": 0.11,
+        "risk_reward": 0.14,
         "reasons_for": [
-          "看涨K线形态",
-          "看涨K线形态",
           "看涨K线形态"
         ],
         "reasons_against": [
           "均线空头排列",
           "看跌K线形态"
         ],
-        "confidence": 1
+        "confidence": -1
       },
       "strategy_short": {
         "direction": "short",
         "label": "做空",
         "entry_zone": [
-          61.9,
+          62.0,
           62.8
         ],
-        "stop_loss": 67.1,
+        "stop_loss": 67.0,
         "take_profit": [
-          62.3,
-          61.7
+          62.2,
+          61.8
         ],
-        "risk_reward": 0.12,
+        "risk_reward": 0.14,
         "reasons_for": [
           "均线空头排列",
           "看跌K线形态"
         ],
         "reasons_against": [
           "RSI 51 偏强",
-          "看涨K线形态",
-          "看涨K线形态",
           "看涨K线形态"
         ],
-        "confidence": -2
+        "confidence": 0
       },
       "primary_strategy": "long"
     },
     {
       "inst_id": "DOGE-USDT",
       "bar": "4H",
-      "timestamp": "2026-12-06T20:00:00+00:00",
-      "price": 0.04868,
-      "change_pct": -1.56,
+      "timestamp": "2026-12-07T04:00:00+00:00",
+      "price": 0.04964,
+      "change_pct": 0.59,
       "candle": {
-        "ts": "2026-12-06T20:00:00+00:00",
-        "open": 0.04945,
-        "high": 0.04951,
-        "low": 0.04867,
-        "close": 0.04868,
-        "vol": 48117806.603674
+        "ts": "2026-12-07T04:00:00+00:00",
+        "open": 0.04935,
+        "high": 0.05026,
+        "low": 0.04927,
+        "close": 0.04964,
+        "vol": 31391867.462774
       },
       "ema20": 0.0,
       "ema50": 0.1,
       "ema200": null,
       "ema_cross": "bear_align",
-      "rsi": 44.5,
+      "rsi": 47.6,
       "rsi_label": "中性",
       "rsi_divergence": null,
       "atr": 0.0,
-      "atr_pct": 4.37,
+      "atr_pct": 4.09,
       "channel": "ranging",
       "slope_high": -0.0,
       "slope_low": -0.0,
@@ -849,11 +857,11 @@
         },
         {
           "price": 0.1,
-          "count": 11
+          "count": 9
         },
         {
           "price": 0.1,
-          "count": 10
+          "count": 7
         }
       ],
       "breakouts": [
@@ -862,24 +870,24 @@
           "time": "2026-12-05T16:00:00+00:00",
           "level": 0.043,
           "close": 0.04389
+        },
+        {
+          "type": "fake_high",
+          "time": "2026-12-07T00:00:00+00:00",
+          "level": 0.04993,
+          "close": 0.04936
+        },
+        {
+          "type": "fake_high",
+          "time": "2026-12-07T04:00:00+00:00",
+          "level": 0.04993,
+          "close": 0.04964
         }
       ],
       "liquidity_highs": [],
       "liquidity_lows": [],
-      "patterns": [
-        {
-          "type": "bearish_engulf",
-          "time": "2026-12-06T20:00:00+00:00",
-          "close": 0.04868
-        }
-      ],
+      "patterns": [],
       "fvgs": [
-        {
-          "type": "bear_fvg",
-          "time": "2026-12-05T12:00:00+00:00",
-          "low": 0.04491,
-          "high": 0.04522
-        },
         {
           "type": "bull_fvg",
           "time": "2026-12-06T12:00:00+00:00",
@@ -893,9 +901,9 @@
           "high": 0.04876
         }
       ],
-      "vol_ratio": 26.0,
-      "bull_signals": 0,
-      "bear_signals": 4,
+      "vol_ratio": 18.0,
+      "bull_signals": 1,
+      "bear_signals": 3,
       "verdict": "偏空",
       "bias": null,
       "strategy_long": {
@@ -914,10 +922,9 @@
         "reasons_for": [],
         "reasons_against": [
           "均线空头排列",
-          "RSI 44 偏弱",
-          "看跌K线形态"
+          "RSI 48 偏弱"
         ],
-        "confidence": -3
+        "confidence": -2
       },
       "strategy_short": {
         "direction": "short",
@@ -933,45 +940,40 @@
         ],
         "risk_reward": 0,
         "reasons_for": [
-          "均线空头排列",
-          "看跌K线形态"
+          "均线空头排列"
         ],
         "reasons_against": [],
-        "confidence": 2
+        "confidence": 1
       },
       "primary_strategy": "short"
     },
     {
       "inst_id": "XRP-USDT",
       "bar": "4H",
-      "timestamp": "2026-12-06T20:00:00+00:00",
-      "price": 0.7675,
-      "change_pct": -0.83,
+      "timestamp": "2026-12-07T04:00:00+00:00",
+      "price": 0.7814,
+      "change_pct": 0.61,
       "candle": {
-        "ts": "2026-12-06T20:00:00+00:00",
-        "open": 0.7739,
-        "high": 0.7838,
-        "low": 0.7669,
-        "close": 0.7675,
-        "vol": 3335040.154993
+        "ts": "2026-12-07T04:00:00+00:00",
+        "open": 0.7767,
+        "high": 0.7875,
+        "low": 0.7747,
+        "close": 0.7814,
+        "vol": 1789393.591339
       },
       "ema20": 0.8,
       "ema50": 0.8,
       "ema200": null,
       "ema_cross": "bear_align",
-      "rsi": 40.4,
+      "rsi": 44.7,
       "rsi_label": "中性",
       "rsi_divergence": null,
       "atr": 0.0,
-      "atr_pct": 3.84,
+      "atr_pct": 3.58,
       "channel": "ranging",
       "slope_high": -0.0,
       "slope_low": -0.0,
       "swing_highs": [
-        [
-          0.9642,
-          "2026-12-01T08:00:00+00:00"
-        ],
         [
           0.9622,
           "2026-12-01T20:00:00+00:00"
@@ -983,6 +985,10 @@
         [
           0.7641,
           "2026-12-05T08:00:00+00:00"
+        ],
+        [
+          0.786,
+          "2026-12-06T16:00:00+00:00"
         ]
       ],
       "swing_lows": [
@@ -1005,25 +1011,39 @@
       ],
       "supports": [
         {
+          "price": 0.8,
+          "count": 7
+        },
+        {
           "price": 0.7,
           "count": 8
+        },
+        {
+          "price": 0.7,
+          "count": 6
         }
       ],
       "resistances": [
         {
           "price": 0.9,
-          "count": 6
-        },
-        {
-          "price": 0.9,
           "count": 8
         },
         {
           "price": 0.9,
-          "count": 10
+          "count": 7
+        },
+        {
+          "price": 0.9,
+          "count": 11
         }
       ],
       "breakouts": [
+        {
+          "type": "fake_high",
+          "time": "2026-12-07T04:00:00+00:00",
+          "level": 0.786,
+          "close": 0.7814
+        },
         {
           "type": "break_high",
           "time": "2026-12-06T12:00:00+00:00",
@@ -1040,6 +1060,11 @@
           "type": "bullish_engulf",
           "time": "2026-12-06T12:00:00+00:00",
           "close": 0.7783
+        },
+        {
+          "type": "bullish_engulf",
+          "time": "2026-12-07T00:00:00+00:00",
+          "close": 0.7769
         }
       ],
       "fvgs": [
@@ -1050,7 +1075,7 @@
           "high": 0.7664
         }
       ],
-      "vol_ratio": 18.0,
+      "vol_ratio": 11.0,
       "bull_signals": 0,
       "bear_signals": 4,
       "verdict": "偏空",
@@ -1059,23 +1084,24 @@
         "direction": "long",
         "label": "做多",
         "entry_zone": [
-          0.7,
-          0.7
+          0.8,
+          0.8
         ],
-        "stop_loss": 0.7,
+        "stop_loss": 0.8,
         "take_profit": [
           0.9,
           0.9
         ],
         "risk_reward": 0,
         "reasons_for": [
+          "看涨K线形态",
           "看涨K线形态"
         ],
         "reasons_against": [
           "均线空头排列",
-          "RSI 40 偏弱"
+          "RSI 45 偏弱"
         ],
-        "confidence": -1
+        "confidence": 0
       },
       "strategy_short": {
         "direction": "short",
@@ -1086,51 +1112,48 @@
         ],
         "stop_loss": 0.9,
         "take_profit": [
-          0.7,
-          0.9
+          0.8,
+          0.7
         ],
         "risk_reward": 0,
         "reasons_for": [
           "均线空头排列"
         ],
         "reasons_against": [
+          "看涨K线形态",
           "看涨K线形态"
         ],
-        "confidence": 0
+        "confidence": -1
       },
       "primary_strategy": "short"
     },
     {
       "inst_id": "PEPE-USDT",
       "bar": "4H",
-      "timestamp": "2026-12-06T20:00:00+00:00",
-      "price": 3.5159e-06,
-      "change_pct": 0.47,
+      "timestamp": "2026-12-07T04:00:00+00:00",
+      "price": 3.58e-06,
+      "change_pct": 1.82,
       "candle": {
-        "ts": "2026-12-06T20:00:00+00:00",
-        "open": 3.4995e-06,
-        "high": 3.5434e-06,
-        "low": 3.4776e-06,
-        "close": 3.5159e-06,
-        "vol": 312047022332.0
+        "ts": "2026-12-07T04:00:00+00:00",
+        "open": 3.5159e-06,
+        "high": 3.6599e-06,
+        "low": 3.4899e-06,
+        "close": 3.58e-06,
+        "vol": 336657245108.0
       },
       "ema20": 0.0,
       "ema50": 0.0,
       "ema200": null,
       "ema_cross": "bear_align",
-      "rsi": 63.4,
+      "rsi": 65.6,
       "rsi_label": "偏强",
       "rsi_divergence": null,
       "atr": 0.0,
-      "atr_pct": 4.95,
+      "atr_pct": 4.69,
       "channel": "ranging",
       "slope_high": 0.0,
       "slope_low": 0.0,
       "swing_highs": [
-        [
-          3.5873e-06,
-          "2026-11-30T00:00:00+00:00"
-        ],
         [
           3.8677e-06,
           "2026-12-01T00:00:00+00:00"
@@ -1142,6 +1165,10 @@
         [
           3.4376e-06,
           "2026-12-03T16:00:00+00:00"
+        ],
+        [
+          3.65e-06,
+          "2026-12-06T16:00:00+00:00"
         ]
       ],
       "swing_lows": [
@@ -1169,27 +1196,14 @@
         },
         {
           "price": 0.0,
-          "count": 7
-        },
-        {
-          "price": 0.0,
-          "count": 7
-        }
-      ],
-      "resistances": [
-        {
-          "price": 0.0,
-          "count": 9
-        },
-        {
-          "price": 0.0,
           "count": 8
         },
         {
           "price": 0.0,
-          "count": 7
+          "count": 9
         }
       ],
+      "resistances": [],
       "breakouts": [
         {
           "type": "fake_low",
@@ -1200,7 +1214,7 @@
         {
           "type": "fake_high",
           "time": "2026-12-06T12:00:00+00:00",
-          "level": 3.5926e-06,
+          "level": 3.598e-06,
           "close": 3.5253e-06
         },
         {
@@ -1212,14 +1226,20 @@
         {
           "type": "fake_high",
           "time": "2026-12-06T16:00:00+00:00",
-          "level": 3.5926e-06,
+          "level": 3.598e-06,
           "close": 3.4982e-06
         },
         {
-          "type": "break_high",
-          "time": "2026-12-06T12:00:00+00:00",
-          "level": 3.4177e-06,
-          "close": 3.5253e-06
+          "type": "fake_high",
+          "time": "2026-12-07T00:00:00+00:00",
+          "level": 3.5873e-06,
+          "close": 3.513e-06
+        },
+        {
+          "type": "fake_high",
+          "time": "2026-12-07T04:00:00+00:00",
+          "level": 3.598e-06,
+          "close": 3.58e-06
         },
         {
           "type": "break_high",
@@ -1237,7 +1257,7 @@
           "type": "break_high",
           "time": "2026-12-06T20:00:00+00:00",
           "level": 3.5108e-06,
-          "close": 3.5159e-06
+          "close": 3.5128e-06
         }
       ],
       "liquidity_highs": [],
@@ -1249,6 +1269,16 @@
           "type": "pin_bar_bear",
           "time": "2026-12-06T16:00:00+00:00",
           "close": 3.4982e-06
+        },
+        {
+          "type": "pin_bar_bear",
+          "time": "2026-12-07T00:00:00+00:00",
+          "close": 3.513e-06
+        },
+        {
+          "type": "bullish_engulf",
+          "time": "2026-12-07T04:00:00+00:00",
+          "close": 3.58e-06
         }
       ],
       "fvgs": [
@@ -1271,7 +1301,7 @@
           "high": 3.4739e-06
         }
       ],
-      "vol_ratio": 29.0,
+      "vol_ratio": 32.0,
       "bull_signals": 3,
       "bear_signals": 1,
       "verdict": "偏多",
@@ -1289,9 +1319,12 @@
           0.0
         ],
         "risk_reward": 0,
-        "reasons_for": [],
+        "reasons_for": [
+          "看涨K线形态"
+        ],
         "reasons_against": [
           "均线空头排列",
+          "看跌K线形态",
           "看跌K线形态"
         ],
         "confidence": -2
@@ -1311,10 +1344,12 @@
         "risk_reward": 0,
         "reasons_for": [
           "均线空头排列",
+          "看跌K线形态",
           "看跌K线形态"
         ],
         "reasons_against": [
-          "RSI 63 偏强"
+          "RSI 66 偏强",
+          "看涨K线形态"
         ],
         "confidence": 1
       },
@@ -1323,26 +1358,26 @@
     {
       "inst_id": "SUI-USDT",
       "bar": "4H",
-      "timestamp": "2026-12-06T20:00:00+00:00",
-      "price": 0.5843,
-      "change_pct": -1.33,
+      "timestamp": "2026-12-07T04:00:00+00:00",
+      "price": 0.5924,
+      "change_pct": 0.34,
       "candle": {
-        "ts": "2026-12-06T20:00:00+00:00",
-        "open": 0.5922,
-        "high": 0.5981,
-        "low": 0.5836,
-        "close": 0.5843,
-        "vol": 493760.5448
+        "ts": "2026-12-07T04:00:00+00:00",
+        "open": 0.5904,
+        "high": 0.6003,
+        "low": 0.5892,
+        "close": 0.5924,
+        "vol": 440296.2799
       },
       "ema20": 0.6,
       "ema50": 0.6,
       "ema200": null,
       "ema_cross": "bear_align",
-      "rsi": 45.4,
+      "rsi": 47.8,
       "rsi_label": "中性",
-      "rsi_divergence": "bullish",
+      "rsi_divergence": null,
       "atr": 0.0,
-      "atr_pct": 4.4,
+      "atr_pct": 4.1,
       "channel": "ranging",
       "slope_high": -0.0,
       "slope_low": -0.0,
@@ -1394,12 +1429,12 @@
           "count": 7
         },
         {
-          "price": 0.6,
-          "count": 6
+          "price": 0.7,
+          "count": 12
         },
         {
           "price": 0.7,
-          "count": 12
+          "count": 10
         }
       ],
       "breakouts": [
@@ -1416,17 +1451,29 @@
           "close": 0.592
         },
         {
+          "type": "fake_low",
+          "time": "2026-12-07T04:00:00+00:00",
+          "level": 0.5912,
+          "close": 0.5924
+        },
+        {
           "type": "break_low",
           "time": "2026-12-06T20:00:00+00:00",
           "level": 0.5912,
-          "close": 0.5843
+          "close": 0.5875
         }
       ],
       "liquidity_highs": [],
       "liquidity_lows": [
         0.0
       ],
-      "patterns": [],
+      "patterns": [
+        {
+          "type": "pin_bar_bear",
+          "time": "2026-12-07T04:00:00+00:00",
+          "close": 0.5924
+        }
+      ],
       "fvgs": [
         {
           "type": "bull_fvg",
@@ -1442,8 +1489,8 @@
         }
       ],
       "vol_ratio": 12.0,
-      "bull_signals": 0,
-      "bear_signals": 4,
+      "bull_signals": 1,
+      "bear_signals": 3,
       "verdict": "偏空",
       "bias": null,
       "strategy_long": {
@@ -1456,17 +1503,16 @@
         "stop_loss": 0.6,
         "take_profit": [
           0.6,
-          0.6
+          0.7
         ],
         "risk_reward": 0,
-        "reasons_for": [
-          "RSI 底背离"
-        ],
+        "reasons_for": [],
         "reasons_against": [
           "均线空头排列",
-          "RSI 45 偏弱"
+          "RSI 48 偏弱",
+          "看跌K线形态"
         ],
-        "confidence": -1
+        "confidence": -3
       },
       "strategy_short": {
         "direction": "short",
@@ -1482,12 +1528,11 @@
         ],
         "risk_reward": 0,
         "reasons_for": [
-          "均线空头排列"
+          "均线空头排列",
+          "看跌K线形态"
         ],
-        "reasons_against": [
-          "RSI 底背离"
-        ],
-        "confidence": 0
+        "reasons_against": [],
+        "confidence": 2
       },
       "primary_strategy": "short"
     }
